@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment and packages
+.venv/
+env/
+venv/
+ENV/
+*.egg-info/
+
+# SQLite database (local data)
+routine.db
+
+# macOS and VS Code
+.DS_Store
+.vscode/
+
+# Other
+*.log
